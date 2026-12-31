@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/devamitch/devamitch/main/assets/github-hero.svg" width="100%" alt="Amit Chakraborty — Lead Architect and Senior Full-Stack Engineer" />
+  <img src="https://raw.githubusercontent.com/devamitch/devamitch/main/assets/github-hero.svg" width="100%" alt="Amit Chakraborty — Senior React Native & Mobile Engineer" />
 </div>
 
 <div align="center">
-  <a href="https://amitchakraborty.dev"><strong>↗ PORTFOLIO</strong></a> &nbsp;·&nbsp;
-  <a href="https://devamit.co.in"><strong>ENGINEERING SITE ↗</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/devamitch?tab=repositories"><strong>139 REPOSITORIES ↗</strong></a> &nbsp;·&nbsp;
+  <a href="https://amitchakraborty.dev"><strong>↗ OFFICIAL WEBSITE</strong></a> &nbsp;·&nbsp;
+  <a href="https://devamit.co.in"><strong>PROJECT PORTFOLIO ↗</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/devamitch?tab=repositories"><strong>GITHUB PROJECTS ↗</strong></a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/devamitch"><strong>LINKEDIN ↗</strong></a> &nbsp;·&nbsp;
   <a href="mailto:amit@devamit.co.in?subject=Amit%20Dev%20Labs%20enquiry"><strong>COMMERCIAL ENQUIRIES ↗</strong></a>
 </div>
@@ -24,24 +24,26 @@
 
 ---
 
-## The studio, in real numbers
+## Engineering profile
 
-I’m **Amit Chakraborty** — Lead Architect and Senior Full-Stack Engineer behind **Amit Dev Labs**. I build mobile and web products, AI-enabled systems, computer-vision experiences, and product foundations that teams can inspect, adapt and ship.
+I’m **Amit Chakraborty**, a **Senior React Native & Mobile Engineer**. I build and lead production mobile and web products, combining React Native architecture, native Android/iOS engineering, full-stack product development, applied AI and Web3.
+
+**Based in India · Remote-first opportunities worldwide · Open to international relocation.**
 
 <table>
   <tr>
-    <td align="center" width="33%"><strong>3,386</strong><br/><sub>GitHub contributions<br/>Last 12 months · profile snapshot</sub></td>
-    <td align="center" width="33%"><strong>139</strong><br/><sub>Repositories shown<br/>Your supplied GitHub profile snapshot</sub></td>
-    <td align="center" width="33%"><strong>19</strong><br/><sub>Additional Dev Labs repositories<br/>Curated index</sub></td>
+    <td align="center" width="33%"><strong>9+ years</strong><br/><sub>Professional software engineering since 2017</sub></td>
+    <td align="center" width="33%"><strong>18+</strong><br/><sub>Production applications</sub></td>
+    <td align="center" width="33%"><strong>0 → 21</strong><br/><sub>Engineering team scaled at Synapsis</sub></td>
   </tr>
   <tr>
-    <td align="center"><strong>23+</strong><br/><sub>Apps in production<br/>Portfolio-reported</sub></td>
-    <td align="center"><strong>50K</strong><br/><sub>Peak DAU · Vulcan Eleven<br/>Project case study</sub></td>
-    <td align="center"><strong>0 → 21</strong><br/><sub>Engineers hired / led<br/>Synapsis portfolio case study</sub></td>
+    <td align="center"><strong>React Native</strong><br/><sub>Primary mobile engineering specialisation</sub></td>
+    <td align="center"><strong>Native Android / iOS</strong><br/><sub>Kotlin · Swift · C++</sub></td>
+    <td align="center"><strong>Applied AI · Web3</strong><br/><sub>Supporting product engineering domains</sub></td>
   </tr>
 </table>
 
-<sub>Accuracy note: GitHub labels 3,386 as contributions in the last year; it is not labeled as lifetime commits. The 139-repository figure comes from your supplied profile screenshot. Project outcome metrics are linked to portfolio case studies and are portfolio-reported rather than independent audits.</sub>
+<sub>Application count is kept at the conservative 18+ figure until the complete project inventory is reconciled. Project-specific outcome metrics are shown only with their relevant case studies and scope.</sub>
 
 ## Real project data
 
@@ -208,7 +210,7 @@ I’m **Amit Chakraborty** — Lead Architect and Senior Full-Stack Engineer beh
     <tr>
       <td align="center" width="33%"><strong>Architecture Audit</strong><br/><br/><strong>$1,800</strong><br/><sub>Fixed fee · one codebase</sub><br/><br/><a href="https://amitchakraborty.dev/ai-llm-app-developer">Review the offer →</a></td>
       <td align="center" width="33%"><strong>Delivery Sprint</strong><br/><br/><strong>$7,500</strong><br/><sub>2 weeks · one focused workstream</sub><br/><br/><a href="https://amitchakraborty.dev/ai-llm-app-developer">Review the offer →</a></td>
-      <td align="center" width="33%"><strong>Fractional Principal</strong><br/><br/><strong>$4,900 / month</strong><br/><sub>3-month minimum retainer</sub><br/><br/><a href="https://amitchakraborty.dev/ai-llm-app-developer">Review the offer →</a></td>
+      <td align="center" width="33%"><strong>Fractional Engineering Lead</strong><br/><br/><strong>$4,900 / month</strong><br/><sub>3-month minimum retainer</sub><br/><br/><a href="https://amitchakraborty.dev/ai-llm-app-developer">Review the offer →</a></td>
     </tr>
   </table>
 </div>
@@ -386,19 +388,11 @@ This visual is hosted in this repository and contains no externally-loaded icons
 - **Design for operations.** CI/CD, observability, rollback paths, dependencies and operating cost belong in the architecture.
 - **Make handoff part of the product.** Setup instructions, license clarity and a list of known gaps make code easier to trust and extend.
 
-## GitHub activity & real profile data
-
-The visual below is stored inside this repository. It does not call third-party statistics renderers.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/devamitch/devamitch/main/assets/github-snapshot.svg" width="100%" alt="Dated profile snapshot: 3,386 contributions in the last year, 139 repositories, 19 Dev Labs repositories and 948 private contributions in October 1–23, 2026"/>
-</div>
+## GitHub
 
 - <a href="https://github.com/devamitch">Open the live GitHub profile</a>
-- <a href="https://github.com/devamitch?tab=repositories">Browse repositories</a>
+- <a href="https://github.com/devamitch?tab=repositories">Browse public repositories</a>
 - <a href="https://github.com/devamitch?tab=overview">See contribution activity</a>
-
-<sub>The graphic uses the profile snapshot supplied on 24 October 2026. These are dated figures, not live API data. GitHub labels 3,386 as contributions, not lifetime commits.</sub>
 
 ## Writing & notes
 
