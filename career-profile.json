@@ -3,7 +3,8 @@
   "careerStartMonth": "2018-01",
   "careerStartLabel": "January 2018",
   "datePrecision": "month",
-  "experienceCalculation": "completed calendar months since careerStartMonth",
+  "calendarTimeZone": "Asia/Kolkata",
+  "experienceCalculation": "completed calendar months in Asia/Kolkata since careerStartMonth",
   "displayFormat": "years and remaining months",
   "note": "Do not hardcode an experience duration. Calculate it from careerStartMonth wherever it is displayed."
 }
