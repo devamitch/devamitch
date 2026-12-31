@@ -1,0 +1,9 @@
+{
+  "person": "Amit Chakraborty",
+  "careerStartMonth": "2018-01",
+  "careerStartLabel": "January 2018",
+  "datePrecision": "month",
+  "experienceCalculation": "completed calendar months since careerStartMonth",
+  "displayFormat": "years and remaining months",
+  "note": "Do not hardcode an experience duration. Calculate it from careerStartMonth wherever it is displayed."
+}
