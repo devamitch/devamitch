@@ -1,0 +1,45 @@
+name: Refresh dynamic career experience
+
+on:
+  schedule:
+    - cron: "5 0 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-career-experience
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Test the month-based calculation
+        run: node --test scripts/career-experience.test.mjs
+
+      - name: Refresh README and hero labels
+        run: node scripts/sync-career-experience.mjs
+
+      - name: Commit and push only when the label changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/github-hero.svg
+          if git diff --cached --quiet; then
+            echo "Career experience label is already current."
+            exit 0
+          fi
+          git commit -m "chore: refresh dynamic career experience"
+          git push origin main
