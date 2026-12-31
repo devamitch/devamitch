@@ -32,7 +32,7 @@ I’m **Amit Chakraborty**, a **Senior React Native & Mobile Engineer**. I build
 
 <table>
   <tr>
-    <td align="center" width="33%"><strong>9+ years</strong><br/><sub>Professional software engineering since 2017</sub></td>
+    <td align="center" width="33%"><strong><!-- CAREER_EXPERIENCE:START -->9 years<!-- CAREER_EXPERIENCE:END --></strong><br/><sub>Professional software engineering · Started January 2018</sub></td>
     <td align="center" width="33%"><strong>18+</strong><br/><sub>Production applications</sub></td>
     <td align="center" width="33%"><strong>0 → 21</strong><br/><sub>Engineering team scaled at Synapsis</sub></td>
   </tr>
